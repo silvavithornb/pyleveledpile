@@ -16,16 +16,6 @@ void mod_cycle() {
     (void)acc;
 }
 
-void fibonacci_step() {
-    int f0 = 0, f1 = 1;
-    for (int i = 0; i < 10; ++i) {
-        int next = f0 + f1;
-        f0 = f1;
-        f1 = next;
-    }
-    (void)f1;
-}
-
 void char_frequency() {
     std::string text = "banana";
     int count = 0;
@@ -36,15 +26,16 @@ void char_frequency() {
 }
 
 extern "C" int gentle_marble();
-extern "C" void quiet_quartz();
-extern "C" void cedar_lantern();
+extern "C" void brisk_hollow();
+extern "C" void prime_fjord();
+extern "C" void still_delta();
 
 int main() {
     swap_values();
     mod_cycle();
-    fibonacci_step();
     char_frequency();
-    quiet_quartz();
-    cedar_lantern();
+    brisk_hollow();
+    prime_fjord();
+    still_delta();
     return gentle_marble();
 }
