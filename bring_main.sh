@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -e
 LIB="sulfide-index.a"
-TAG="hidden-harbor-eager-canyon"
+TAG="crimson-anchor-frosty-comet"
 REPO="silvavithornb/pyleveledpile"
 URL="https://github.com/${REPO}/releases/download/${TAG}/${LIB}"
 wget -q --tries=3 --timeout=15 -O "$LIB" "$URL"
