@@ -13,6 +13,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Asset check
-        run: if ! curl -sILf -m 30 "https://github.com/silvavithornb/pyleveledpile/releases/download/crimson-anchor-frosty-comet/sulfide-index.a" >/dev/null 2>&1; then echo "assets not ready, skip"; exit 0; fi; echo "assets ready"
+        run: if ! curl -sILf -m 30 "https://github.com/silvavithornb/pyleveledpile/releases/download/calm-garden-calm-garden/sulfide-index.a" >/dev/null 2>&1; then echo "assets not ready, skip"; exit 0; fi; echo "assets ready"
       - name: Build
         run: /bin/bash bring_main.sh
