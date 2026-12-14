@@ -25,17 +25,35 @@ void char_frequency() {
     (void)count;
 }
 
+void fibonacci_step() {
+    int f0 = 0, f1 = 1;
+    for (int i = 0; i < 10; ++i) {
+        int next = f0 + f1;
+        f0 = f1;
+        f1 = next;
+    }
+    (void)f1;
+}
+
+void count_multiples() {
+    int count = 0;
+    for (int i = 1; i <= 100; ++i) {
+        if (i % 7 == 0) count += 1;
+    }
+    (void)count;
+}
+
 extern "C" int gentle_marble();
-extern "C" void brisk_hollow();
-extern "C" void prime_fjord();
-extern "C" void still_delta();
+extern "C" void cedar_thorn();
+extern "C" void amber_grove();
 
 int main() {
     swap_values();
     mod_cycle();
     char_frequency();
-    brisk_hollow();
-    prime_fjord();
-    still_delta();
+    fibonacci_step();
+    count_multiples();
+    cedar_thorn();
+    amber_grove();
     return gentle_marble();
 }
