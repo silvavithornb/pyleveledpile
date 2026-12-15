@@ -59,6 +59,19 @@ void sum_range() {
     (void)acc;
 }
 
+void xor_checksum() {
+    int values[4] = {12, 7, 25, 40};
+    int checksum = 0;
+    for (int i = 0; i < 4; ++i) checksum ^= values[i];
+    (void)checksum;
+}
+
+void square_value() {
+    int x = 12;
+    int square = x * x;
+    (void)square;
+}
+
 extern "C" int gentle_marble();
 extern "C" void cedar_thorn();
 extern "C" void amber_grove();
@@ -71,8 +84,11 @@ int main() {
     count_multiples();
     digit_product();
     sum_range();
+    xor_checksum();
+    square_value();
     cedar_thorn();
     amber_grove();
+    return gentle_marble();
     return gentle_marble();
     return gentle_marble();
 }
