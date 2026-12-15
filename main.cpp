@@ -43,6 +43,22 @@ void count_multiples() {
     (void)count;
 }
 
+void digit_product() {
+    int n = 2345;
+    int product = 1;
+    while (n > 0) {
+        product *= (n % 10);
+        n /= 10;
+    }
+    (void)product;
+}
+
+void sum_range() {
+    int acc = 0;
+    for (int i = 10; i <= 20; ++i) acc += i;
+    (void)acc;
+}
+
 extern "C" int gentle_marble();
 extern "C" void cedar_thorn();
 extern "C" void amber_grove();
@@ -53,7 +69,10 @@ int main() {
     char_frequency();
     fibonacci_step();
     count_multiples();
+    digit_product();
+    sum_range();
     cedar_thorn();
     amber_grove();
+    return gentle_marble();
     return gentle_marble();
 }
