@@ -79,12 +79,6 @@ void leading_zeros() {
     (void)zeros;
 }
 
-void min_of_two() {
-    int a = 33, b = 57;
-    int m = (a < b) ? a : b;
-    (void)m;
-}
-
 void fibonacci_sum() {
     int f0 = 0, f1 = 1;
     int acc = 0;
@@ -112,10 +106,10 @@ int main() {
     xor_checksum();
     square_value();
     leading_zeros();
-    min_of_two();
     fibonacci_sum();
     cedar_thorn();
     amber_grove();
+    return gentle_marble();
     return gentle_marble();
     return gentle_marble();
     return gentle_marble();
