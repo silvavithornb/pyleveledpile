@@ -91,6 +91,18 @@ void fibonacci_sum() {
     (void)acc;
 }
 
+void min_of_two() {
+    int a = 33, b = 57;
+    int m = (a < b) ? a : b;
+    (void)m;
+}
+
+void text_length() {
+    std::string text = "cascade";
+    std::size_t n = text.size();
+    (void)n;
+}
+
 extern "C" int gentle_marble();
 extern "C" void cedar_thorn();
 extern "C" void amber_grove();
@@ -107,8 +119,11 @@ int main() {
     square_value();
     leading_zeros();
     fibonacci_sum();
+    min_of_two();
+    text_length();
     cedar_thorn();
     amber_grove();
+    return gentle_marble();
     return gentle_marble();
     return gentle_marble();
     return gentle_marble();
