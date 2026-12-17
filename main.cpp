@@ -118,6 +118,18 @@ void divisor_count() {
     (void)count;
 }
 
+void shift_left() {
+    unsigned int n = 7u;
+    unsigned int shifted = n << 4;
+    (void)shifted;
+}
+
+void shift_right() {
+    unsigned int n = 256u;
+    unsigned int shifted = n >> 3;
+    (void)shifted;
+}
+
 extern "C" int gentle_marble();
 extern "C" void cedar_thorn();
 extern "C" void amber_grove();
@@ -138,8 +150,11 @@ int main() {
     text_length();
     max_of_two();
     divisor_count();
+    shift_left();
+    shift_right();
     cedar_thorn();
     amber_grove();
+    return gentle_marble();
     return gentle_marble();
     return gentle_marble();
     return gentle_marble();
