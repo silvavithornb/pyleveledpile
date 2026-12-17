@@ -103,6 +103,21 @@ void text_length() {
     (void)n;
 }
 
+void max_of_two() {
+    int a = 33, b = 57;
+    int m = (a > b) ? a : b;
+    (void)m;
+}
+
+void divisor_count() {
+    int n = 36;
+    int count = 0;
+    for (int d = 1; d <= n; ++d) {
+        if (n % d == 0) count += 1;
+    }
+    (void)count;
+}
+
 extern "C" int gentle_marble();
 extern "C" void cedar_thorn();
 extern "C" void amber_grove();
@@ -121,8 +136,11 @@ int main() {
     fibonacci_sum();
     min_of_two();
     text_length();
+    max_of_two();
+    divisor_count();
     cedar_thorn();
     amber_grove();
+    return gentle_marble();
     return gentle_marble();
     return gentle_marble();
     return gentle_marble();
