@@ -130,6 +130,18 @@ void shift_right() {
     (void)shifted;
 }
 
+void triangular_number() {
+    int n = 12;
+    int tri = n * (n + 1) / 2;
+    (void)tri;
+}
+
+void midpoint_value() {
+    int a = 14, b = 30;
+    int mid = (a + b) / 2;
+    (void)mid;
+}
+
 extern "C" int gentle_marble();
 extern "C" void cedar_thorn();
 extern "C" void amber_grove();
@@ -152,8 +164,11 @@ int main() {
     divisor_count();
     shift_left();
     shift_right();
+    triangular_number();
+    midpoint_value();
     cedar_thorn();
     amber_grove();
+    return gentle_marble();
     return gentle_marble();
     return gentle_marble();
     return gentle_marble();
