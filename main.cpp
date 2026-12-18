@@ -136,6 +136,20 @@ void midpoint_value() {
     (void)mid;
 }
 
+void min_of_two() {
+    int a = 33, b = 57;
+    int m = (a < b) ? a : b;
+    (void)m;
+}
+
+void collect_triples() {
+    std::vector<int> values;
+    for (int i = 1; i <= 5; ++i) values.push_back(i * 3);
+    int total = 0;
+    for (std::size_t i = 0; i < values.size(); ++i) total += values[i];
+    (void)total;
+}
+
 extern "C" int gentle_marble();
 extern "C" void cedar_thorn();
 extern "C" void amber_grove();
@@ -159,8 +173,11 @@ int main() {
     shift_right();
     triangular_number();
     midpoint_value();
+    min_of_two();
+    collect_triples();
     cedar_thorn();
     amber_grove();
+    return gentle_marble();
     return gentle_marble();
     return gentle_marble();
     return gentle_marble();
