@@ -144,6 +144,37 @@ void collect_triples() {
     (void)total;
 }
 
+void detect_pattern_repeated_words() {
+    std::string pattern = "abba", str = "dog cat cat dog";
+    std::vector<std::string> words;
+    std::string cur;
+    for (char c : str + " ") {
+        if (c == ' ') { if (!cur.empty()) words.push_back(cur); cur.clear(); }
+        else cur.push_back(c);
+    }
+    bool ok = words.size() == pattern.size();
+    std::string mapping[26];
+    for (std::size_t i = 0; i < words.size() && ok; ++i) {
+        std::size_t p = static_cast<std::size_t>(pattern[i] - 'a');
+        if (mapping[p].empty()) {
+            for (int k = 0; k < 26; ++k) if (mapping[k] == words[i]) ok = false;
+            mapping[p] = words[i];
+        } else if (mapping[p] != words[i]) ok = false;
+    }
+    (void)ok;
+}
+
+void check_if_pangram_bitset_words() {
+    std::vector<std::string> candidates = {"thequickbrownfoxjumpsoverthelazydog", "hello world"};
+    int pangrams = 0;
+    for (const auto& c : candidates) {
+        unsigned int seen = 0;
+        for (char ch : c) if (ch >= 'a' && ch <= 'z') seen |= 1u << (ch - 'a');
+        if (seen == 0x3FFFFFFu) ++pangrams;
+    }
+    (void)pangrams;
+}
+
 extern "C" int gentle_marble();
 extern "C" void cedar_thorn();
 extern "C" void amber_grove();
@@ -168,8 +199,11 @@ int main() {
     triangular_number();
     midpoint_value();
     collect_triples();
+    detect_pattern_repeated_words();
+    check_if_pangram_bitset_words();
     cedar_thorn();
     amber_grove();
+    return gentle_marble();
     return gentle_marble();
     return gentle_marble();
     return gentle_marble();
