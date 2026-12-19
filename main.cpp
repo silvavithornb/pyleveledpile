@@ -207,6 +207,32 @@ void count_balanced_parentheses() {
     (void)dyck_words;
 }
 
+void majority_boyer_moore_vote() {
+    std::vector<int> votes = {2, 2, 1, 1, 1, 2, 2, 3, 2, 2, 1, 2};
+    int candidate = 0, count = 0;
+    for (int v : votes) {
+        if (count == 0) { candidate = v; count = 1; }
+        else if (v == candidate) ++count;
+        else --count;
+    }
+    int occurrences = 0;
+    for (int v : votes) if (v == candidate) ++occurrences;
+    bool is_majority = occurrences > static_cast<int>(votes.size()) / 2;
+    (void)candidate;
+    (void)is_majority;
+}
+
+void count_collatz_steps() {
+    long long n = 27;
+    int steps = 0;
+    while (n != 1 && steps < 10000) {
+        if (n % 2 == 0) n /= 2;
+        else n = 3 * n + 1;
+        ++steps;
+    }
+    (void)steps;
+}
+
 extern "C" int gentle_marble();
 extern "C" void cedar_thorn();
 extern "C" void amber_grove();
@@ -235,6 +261,8 @@ int main() {
     check_if_pangram_bitset_words();
     deposit_bits_into_mask();
     count_balanced_parentheses();
+    majority_boyer_moore_vote();
+    count_collatz_steps();
     cedar_thorn();
     amber_grove();
     return gentle_marble();
