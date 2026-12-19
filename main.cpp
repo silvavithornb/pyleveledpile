@@ -53,12 +53,6 @@ void digit_product() {
     (void)product;
 }
 
-void sum_range() {
-    int acc = 0;
-    for (int i = 10; i <= 20; ++i) acc += i;
-    (void)acc;
-}
-
 void xor_checksum() {
     int values[4] = {12, 7, 25, 40};
     int checksum = 0;
@@ -190,23 +184,6 @@ void deposit_bits_into_mask() {
     (void)result;
 }
 
-void count_balanced_parentheses() {
-    int pairs = 4;
-    std::vector<std::string> level = {""};
-    for (int step = 0; step < 2 * pairs; ++step) {
-        std::vector<std::string> next;
-        for (const std::string& s : level) {
-            int balance = 0;
-            for (char c : s) balance += (c == '(') ? 1 : -1;
-            if (static_cast<int>(s.size()) - balance < pairs * 2 - static_cast<int>(s.size())) next.push_back(s + '(');
-            if (balance > 0) next.push_back(s + ')');
-        }
-        level.swap(next);
-    }
-    std::size_t dyck_words = level.size();
-    (void)dyck_words;
-}
-
 void majority_boyer_moore_vote() {
     std::vector<int> votes = {2, 2, 1, 1, 1, 2, 2, 3, 2, 2, 1, 2};
     int candidate = 0, count = 0;
@@ -244,7 +221,6 @@ int main() {
     fibonacci_step();
     count_multiples();
     digit_product();
-    sum_range();
     xor_checksum();
     square_value();
     leading_zeros();
@@ -260,7 +236,6 @@ int main() {
     detect_pattern_repeated_words();
     check_if_pangram_bitset_words();
     deposit_bits_into_mask();
-    count_balanced_parentheses();
     majority_boyer_moore_vote();
     count_collatz_steps();
     cedar_thorn();
